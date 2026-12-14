@@ -22,6 +22,16 @@ tooling    Python · JavaScript · Claude API
 currently  automating doc review and doc-sync checks
 ```
 
+<div align="center">
+
+![Merged PRs](https://img.shields.io/badge/Doc_PRs_merged-377-9ece6a?style=for-the-badge)
+![Files](https://img.shields.io/badge/Files_changed-2%2C507-7aa2f7?style=for-the-badge)
+![Lines](https://img.shields.io/badge/Lines_added-110k-bb9af7?style=for-the-badge)
+
+<img src="assets/prs.svg" alt="Merged documentation PRs per month" width="100%" />
+
+</div>
+
 ---
 
 ## 🧠 About me
